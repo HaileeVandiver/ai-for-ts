@@ -1,0 +1,44 @@
+vercel ai sdk 
+generate text is the method we're used to using - creates a response in one shot, 
+give it a model, give it a prompt and return something. returns one blob of data
+there's also stream text - stream text allows the responses to come in as they are available instead of waiting and 
+streams to the cli. returns a text stream that you iterate by chunk
+model message - create a conversation with this api, set up tp accept a prompt in the terminal window. 
+this is a type a typescipt type that ships with the ai sdk enforces rules about what the type 
+looks like 
+tool: fuctions that our ai apps have access to. there are a lot of built in tools that ship 
+
+system: accepts roles, the roles are predefined by the sdk and are widely accepted in the ai 
+community 
+
+when generating structured output use zod which will help us make a view model with certain types for the returned output 
+gives you the option to ask for the data in a certain format instead of shaping it after you have gotten it 
+
+ai sdk is an opensource project but it is made to work with vercel 
+
+if you have data in json data that you want to pass into an llm tocategorize or reformat we can use that as an input and get the data back as an output with zod 
+
+skills are markdown files that help you do certain things 
+skills.md 
+npm skill 
+repository of skills called skills.sh  
+
+the stepCountis() is a function to ensure you stop calling the llm after a certain number of hits 
+
+tool is additionally capability we are giving to the model. examples: looking up time, looking up location a tool is a function that does something specific 
+ a skill file is a markdown file that provices context. in the description of the tool you can add context, it is sort of like a prompt. 
+ those keyb=words may allow for it to be called when they show up in prompts 
+ it knows when to run the tool based on the conversations
+
+
+embeddings and rag 
+- so the models know about our data 
+-phrases: something to look up later didn't relaly understand the example 
+
+vector databses -like pinecone, system where we return the right types of results
+
+add on knowledge and scoring to the functionality 
+npm run rag and add aquestion 
+generally the rag would come from pinecone or another database like that but you can mansually enter it like we did in knowledge.ts 
+
+hmm I did an npm build on my project but it still runs on local host..not sure what the build is and how it is different than local host 

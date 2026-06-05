@@ -1,0 +1,94 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 0 20px;
+  color: #111;
+}
+
+h1 { font-size: 1.5rem; margin-bottom: 4px; }
+h2 { font-size: 1rem; color: #374151; margin: 24px 0 8px; }
+
+table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+th {
+  background: #f9fafb;
+  font-size: 0.8rem;
+  color: #6b7280;
+  text-align: left;
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+td { padding: 6px 8px; border-bottom: 1px solid #f3f4f6; }
+td input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  padding: 5px 8px;
+  font-size: 0.9rem;
+}
+td input:focus { outline: 2px solid #2563eb; border-color: transparent; }
+
+.btn-remove {
+  background: none;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.btn-remove:hover { background: #fef2f2; }
+
+.row-actions { display: flex; gap: 8px; margin: 4px 0 20px; }
+
+.btn {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+.btn-secondary { background: #fff; color: #111; border: 1px solid #d1d5db; }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.search-form { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin: 8px 0 16px; }
+.search-form label { font-size: 0.8rem; color: #6b7280; display: block; margin-bottom: 4px; }
+.search-form input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  padding: 7px 10px;
+  font-size: 0.9rem;
+}
+.search-form input:focus { outline: 2px solid #2563eb; border-color: transparent; }
+
+.alliance-panel {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 4px 0 20px;
+}
+.alliance-row { margin-bottom: 10px; }
+.alliance-row:last-child { margin-bottom: 0; }
+.alliance-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 99px;
+  margin-left: 6px;
+}
+.star { background: #dbeafe; color: #1e40af; }
+.sky  { background: #d1fae5; color: #065f46; }
+.one  { background: #fce7f3; color: #9d174d; }
+.ind  { background: #f3f4f6; color: #6b7280; }
+.partners { font-size: 0.82rem; color: #6b7280; margin-top: 3px; }
+
+hr { border: none; border-top: 1px solid #e5e7eb; margin: 24px 0; }
+
+.output { margin-top: 24px; white-space: pre-wrap; line-height: 1.7; min-height: 40px; }
